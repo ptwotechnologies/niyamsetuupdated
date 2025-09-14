@@ -624,20 +624,20 @@ h5 {font-size: 18px; line-height: 24px;}
 .navbar-toggler span:nth-child(3) {transform: rotate(-45deg); transform-origin: 15% 100%;}
 .collapse:not(.show) {display: none;}
 button:focus {outline: none;}
-.navbar-collapse {background: var(--e-global-color-white); position: absolute; right: 0px; width: 100%; top: 50px; border-radius: 15px; z-index: 16; padding: 0; box-shadow: 0px 0px 100px rgb(0 0 0 / 25%);}
+.navbar-collapse {background: var(--e-global-color-light-white); position: absolute; right: 0px; width: 100%; top: 50px; border-radius: 15px; z-index: 16; padding: 0; box-shadow: 0px 0px 100px rgb(0 0 0 / 25%);}
 .navbar-collapse .drop-down-pages {margin-left: 0;}
 .navbar-collapse ul{align-items: unset; text-align: unset; margin-left: 0;}
 .navbar li {margin: 0; border-bottom: 1px solid var(--e-global-color-white);}
 .navbar-nav li:last-child {margin: 0; border: none;}
 .navbar-nav .nav-item a {padding: 10px 20px 11px !important; color: var(--e-global-color-primary) !important;}
-.navbar-nav .nav-item a:hover {color: var(--e-global-color-primary) !important; background-color: var(--e-global-color-very-soft-orange); border-radius: 0;}
-.navbar-nav .active > a {color: var(--e-global-color-primary) !important; background-color: var(--e-global-color-very-soft-orange); border-radius: 0;}
+.navbar-nav .nav-item a:hover {color: var(--e-global-color-primary) !important; background-color: var(--e-global-color-white); border-radius: 0;}
+.navbar-nav .active > a {color: var(--e-global-color-primary) !important; background-color: var(--e-global-color-white); border-radius: 0;}
 .navbar-nav li:first-child a:hover {border-radius: 14px 14px 0 0;}
 .navbar-nav .active:first-child > a {border-radius: 14px 14px 0 0;}
 .navbar-nav .nav-item:last-child a:hover {border-radius: 0 0 14px 14px;}
 .navbar-nav .active:last-child > a {border-radius: 0 0 14px 14px;}
 .navbar-nav .drop-down-pages .nav-item a {padding: 6px 32px 7px !important; color: var(--e-global-color-primary) !important; white-space: break-spaces; position: relative;}
-.navbar-nav .drop-down-pages .active > a {color: var(--e-global-color-primary) !important; background-color: rgb(225 187 152 / 45%) !important;}
+.navbar-nav .drop-down-pages .active > a {color: var(--e-global-color-primary) !important; background-color: rgba(225, 187, 152, 0.45) !important;}
 .navbar-nav .drop-down-pages .active > a:hover {background-color: rgb(225 187 152 / 45%) !important;}
 .navbar-nav .nav-item .dropdown-item:hover {background-color: rgb(225 187 152 / 45%) !important;}
 .navbar-nav .dropdown-menu {position: static; border: none; margin-top: 2px; background-color: var(--e-global-color-white); box-shadow: none; min-width: 100%;}

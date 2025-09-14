@@ -100,7 +100,7 @@ h6{
     padding-left: 34px;
     letter-spacing: 0.6px;
     text-transform: uppercase;
-    color: var(--e-global-color-accent);
+    color: var(--e-global-color-black);
 }
 p{
     font-size: 20px;
@@ -124,7 +124,7 @@ p{
     font-size: 14px;
     line-height: 20px;
     font-weight: 400;
-    color: var(--e-global-color-black);
+    color: var(--e-global-color-light-white);
 }
 a{
     font-size: 16px;
@@ -171,7 +171,7 @@ h6:before{
     background-repeat: no-repeat;
 }
 .header {
-    /* background-color: brown; */
+    /* background-color: black; */
     padding: 25px 0px;
     position: relative;
     z-index: 5;
@@ -180,6 +180,7 @@ h6:before{
 .header-background-color {
    background-color: #1b1b1b; 
 }
+
 
 .navbar-collapse ul{
     text-align: center;
@@ -303,6 +304,14 @@ h6:before{
     padding-right: 0;
     margin-left: 0;
 }
+/* Logo visibility and alignment - sitewide */
+.header .navbar-brand img {
+    max-height: 80px;   /* increase size for clarity */
+    margin-left: 10px;  /* adjust alignment */
+}
+
+
+
 
 
 
@@ -338,6 +347,7 @@ h6:before{
 .last_list a:hover{
     color: var(--e-global-color-very-soft-orange);
 }
+
 
 /* Banner */
 
@@ -723,8 +733,8 @@ h6:before{
     height: 53px;
     width: 239px;
     padding: 10px 10px 14px 26px;
-    color: var(--e-global-color-text);
-    background-color: var(--e-global-color-white);
+    color: var(--e-global-color-black);
+    background-color: var(--e-global-color-light-white);
     border-radius: 25px;
     overflow: visible;
     border: none;
@@ -797,7 +807,7 @@ h6:before{
 
 .case-con {
     padding: 154px 0;
-    background: var(--e-global-color-light-grayish-orange);
+    background: var(--e-global-color-text);
 }
 .case-con .container-fluid{
     max-width: 1510px
@@ -1108,7 +1118,7 @@ h6:before{
 }
 .lawyer-con .lawyer-box .content h4{
     font-weight: 700;
-    color: var(--e-global-color-primary);
+    color: var(--e-global-color-light-white);
 }
 .lawyer-con .lawyer-box .content span{
     display: block;
@@ -1136,7 +1146,7 @@ h6:before{
     height: 45px;
     width: 45px;
     line-height: 45px;
-    color: var(--e-global-color-white);
+    color: var(--e-global-color-black);
     background: var(--e-global-color-accent);
     border-radius: 100px;
     transition: all 0.3s ease-in-out;
@@ -1324,7 +1334,7 @@ h6:before{
     background: var(--e-global-color-very-dark-black-blue);
 }
 .footer-con .upper_portion button:hover i{
-    color: var(--e-global-color-white);
+    color: var(--e-global-color-black);
 }
 .footer-con .middle_portion{
     padding: 98px 44px 90px 45px;
@@ -1525,10 +1535,23 @@ h6:before{
     background: var(--e-global-color-very-dark-black-blue);
 }
 
+/* Footer logo styling */
+/* Footer logo alignment */
+.footer-con .footer-logo img {
+    max-height: 80px;   /* match navbar logo size */
+    margin-left: 10px;  /* align properly */
+    display: block;
+}
+.footer-con .footer-logo {
+    text-align: left;   /* change to center if you want it centered */
+}
+
+
+
 /* Sub Banner */
 
 .sub_banner {
-    background: var(--e-global-color-primary);
+    background: var(--e-global-color-light-white);
 }
 .sub_banner::before{
     content: "";
@@ -1538,7 +1561,7 @@ h6:before{
     height: 100%;
     opacity: 45%;
     position: absolute;
-    background: url(../images/subbanner-backgroundimage.jpg);
+    background: url(../images/subbanner-backgroundimage.png);
     background-position: bottom;
     background-size: cover;
     background-repeat: no-repeat;
@@ -1682,7 +1705,7 @@ h6:before{
     margin: 0 auto 30px;
     text-align: center;
     border-radius: 20px;
-    background-color: var(--e-global-color-white);
+    background-color: var(--e-global-color-black);
     border: 1px solid transparent;
     transition: all 0.3s ease-in-out;
     display: flex;
@@ -1710,7 +1733,7 @@ h6:before{
 
 /* === Text Section (Bottom Half) === */
 .contact-con .contact-box h5 {
-    color: var(--e-global-color-primary);
+    color: var(--e-global-color-white);
     margin-bottom: 8px;
     transition: all 0.3s ease-in-out;
 }
@@ -1887,7 +1910,7 @@ h6:before{
     text-align: center;
     border-radius: 100px;
     display: inline-block;
-    background: var(--e-global-color-accent);
+    background: var(--e-global-color-light-white);
 }
 .faq_testimonial-con .testimonial_content .testimonial-starimage{
     margin-bottom: 12px;
@@ -1895,7 +1918,7 @@ h6:before{
 }
 .faq_testimonial-con .content-box p{
     margin-bottom: 26px;
-    color: var(--e-global-color-primary);
+    color: var(--e-global-color-light-white);
 }
 .faq_testimonial-con .review-content{
     width: 228px;
@@ -1922,7 +1945,7 @@ h6:before{
     font-weight: 600;
     display: block;
     margin-bottom: 4px;
-    color: var(--e-global-color-primary);
+    color: var(--e-global-color-light-white);
 }
 .faq_testimonial-con .review-content .position{
     font-size: 14px;
@@ -1968,6 +1991,13 @@ h6:before{
     position: absolute;
     right: -125px;
     top: 0;
+}
+/* Override the whole testimonial box */
+.faq_testimonial-con .testimonial_content {
+    background-color: #1c1c1c !important; /* White box */
+    border-radius: 20px;
+    padding: 75px 65px 56px;
+    box-shadow: 0 6px 30px rgba(0,0,0,0.08); /* subtle shadow */
 }
 
 /* Team Page */
@@ -2359,7 +2389,7 @@ h6:before{
     cursor: pointer;
     text-align: center;
     border-radius: 20px;
-    background: var(--e-global-color-white);
+    background: var(--e-global-color-black);
     position: relative;
     transition: all 0.3s ease-in-out;
     overflow: hidden;
@@ -2403,7 +2433,7 @@ h6:before{
 /* === Bottom Text Section === */
 .practice-con .practice-box h5 {
     margin-bottom: 13px;
-    color: var(--e-global-color-primary);
+    color: var(--e-global-color-white);
     transition: all 0.3s ease-in-out;
 }
 
@@ -2420,14 +2450,14 @@ h6:before{
     line-height: 41px;
     border-radius: 100px;
     text-align: center;
-    color: var(--e-global-color-white);
+    color: var(--e-global-color-light-white);
     background: var(--e-global-color-accent);
     transition: all 0.3s ease-in-out;
 }
 
 /* === Hover Effects === */
 .practice-con .box:hover {
-    background-color: var(--e-global-color-accent);
+    background-color: var(--e-global-color-light-white);
 }
 
 .practice-con .box:hover h5,
@@ -2631,7 +2661,7 @@ h6:before{
 
 .succeed-con{
     padding: 152px 0 138px;
-    background: var(--e-global-color-light-grayish-orange);
+    background: var(--e-global-color-light-white);
 }
 .succeed-con .succeed_content{
     padding: 50px 85px 0 0;
@@ -2648,7 +2678,7 @@ h6:before{
 .succeed-con .succeed_content .text {
     margin-bottom: 42px;
     padding-bottom: 32px;
-    border-bottom: 1px solid var(--e-global-color-very-light-gray);
+    border-bottom: 1px solid var(--e-global-color-black);
 }
 .succeed-con .succeed_content ul li {
     position: relative;
@@ -2665,7 +2695,7 @@ h6:before{
     text-align: center;
     border-radius: 100%;
     color: var(--e-global-color-secondary);
-    background-color: var(--e-global-color-accent);
+    background-color: var(--e-global-color-black);
 }
 .succeed-con .succeed_content ul li p {
     line-height: 20px;
@@ -2678,7 +2708,7 @@ h6:before{
     text-align: center;
     border-radius: 15px;
     border: 1px solid var(--e-global-color-white);
-    background: var(--e-global-color-white);
+    background: var(--e-global-color-black);
     transition: all 0.3s ease-in-out;
 }
 .succeed-con .box{
@@ -3388,7 +3418,7 @@ h6:before{
 .expertise-con .expertise-box {
     border-radius: 15px;
     text-align: center;
-    background-color: var(--e-global-color-white);
+    background-color: var(--e-global-color-black);
     box-shadow: 0 0px 20px rgb(0 0 0 / 5%) inset;
     transition: all 0.3s ease-in-out;
 }
@@ -3397,7 +3427,7 @@ h6:before{
 }
 .expertise-con .expertise-box .box-content h5 {
     margin-bottom: 8px;
-    color: var(--e-global-color-primary);
+    color: var(--e-global-color-light-white);
     transition: all 0.3s ease-in-out;
 }
 .expertise-con .expertise-box .box-content h5:hover {
@@ -3496,7 +3526,7 @@ h6:before{
 .legal_matter_lawyer .lawyer-box {
     padding: 15px 15px 30px;
     border-radius: 15px;
-    background: var(--e-global-color-white);
+    background: var(--e-global-color-black);
     box-shadow: 19px 0 54px rgb(0 0 0 / 4%);
 }
 .legal_matter_lawyer .lawyer-box figure {
@@ -3569,8 +3599,8 @@ h6:before{
     height: 53px;
     width: 239px;
     padding: 11px 10px 14px 26px;
-    color: var(--e-global-color-text);
-    background-color: var(--e-global-color-white);
+    color: var(--e-global-color-black);
+    background-color: var(--e-global-color-light-white);
     border-radius: 25px;
     overflow: visible;
     border: none;
@@ -3820,7 +3850,7 @@ h6:before{
 
 #button {
     display: inline-block;
-    background-color: var(--e-global-color-very-soft-orange);
+    background-color: var(--e-global-color-light-white);
     width: 64px;
     height: 64px;
     text-align: center;
@@ -3846,7 +3876,7 @@ h6:before{
     font-family: "Font Awesome 5 free";
     font-size: 20px;
     line-height: 20px;
-    color: #fff;
+    color: #1c1c1c;
     font-weight: 600;
 }
 #button.show {
