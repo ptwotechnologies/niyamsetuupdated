@@ -146,7 +146,7 @@ h6:before{
     width: 23px;
     height: 2px;
     position: absolute;
-    background-color: var(--e-global-color-accent);
+    background-color: var(--e-global-color-black);
 }
 .span_borderbootom{
     border-bottom: 1px solid var(--e-global-color-primary);
